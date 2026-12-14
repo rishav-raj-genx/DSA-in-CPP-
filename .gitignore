@@ -1,0 +1,13 @@
+# Compiled executables and debug symbols
+*.out
+*.exe
+*.app
+*.o
+*.obj
+*.dSYM/
+
+# Editor / OS generated artifacts
+.DS_Store
+**/.DS_Store
+.vscode/
+tempCodeRunnerFile*
